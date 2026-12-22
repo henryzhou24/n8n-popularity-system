@@ -4,38 +4,12 @@
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=_Wf0NikMyAA",
         "popularity_metrics": {
-            "views": 428182,
-            "likes": 6839,
-            "comments": 84
+            "views": 429572,
+            "likes": 6846,
+            "comments": 85
         },
-        "like_to_view_ratio": 0.016,
+        "like_to_view_ratio": 0.0159,
         "comment_to_view_ratio": 0.0002,
-        "country": "US"
-    },
-    {
-        "workflow": "Master 80% of n8n in 36 Minutes",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=e3OV3LnrS7o",
-        "popularity_metrics": {
-            "views": 897257,
-            "likes": 17189,
-            "comments": 591
-        },
-        "like_to_view_ratio": 0.0192,
-        "comment_to_view_ratio": 0.0007,
-        "country": "US"
-    },
-    {
-        "workflow": "n8n Apps: a front end for your workflows",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=8wCdv2edtNI",
-        "popularity_metrics": {
-            "views": 8155,
-            "likes": 144,
-            "comments": 17
-        },
-        "like_to_view_ratio": 0.0177,
-        "comment_to_view_ratio": 0.0021,
         "country": "US"
     },
     {
@@ -43,7 +17,7 @@
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=dZrP2X4zCGk",
         "popularity_metrics": {
-            "views": 7384,
+            "views": 7403,
             "likes": 100,
             "comments": 10
         },
@@ -52,16 +26,16 @@
         "country": "US"
     },
     {
-        "workflow": "Seriously, please watch this before you start learning n8n",
+        "workflow": "Master 80% of n8n in 36 Minutes",
         "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=ofC4OeNjDx8",
+        "url": "https://www.youtube.com/watch?v=e3OV3LnrS7o",
         "popularity_metrics": {
-            "views": 334329,
-            "likes": 5808,
-            "comments": 635
+            "views": 898309,
+            "likes": 17197,
+            "comments": 591
         },
-        "like_to_view_ratio": 0.0174,
-        "comment_to_view_ratio": 0.0019,
+        "like_to_view_ratio": 0.0191,
+        "comment_to_view_ratio": 0.0007,
         "country": "US"
     },
     {
@@ -69,25 +43,64 @@
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=4cQWJViybAQ",
         "popularity_metrics": {
-            "views": 1047459,
-            "likes": 11027,
-            "comments": 262
+            "views": 1047717,
+            "likes": 11029,
+            "comments": 263
         },
         "like_to_view_ratio": 0.0105,
         "comment_to_view_ratio": 0.0003,
         "country": "US"
     },
     {
-        "workflow": "You NEED to Use n8n RIGHT NOW!! (Free, Local, Private)",
+        "workflow": "n8n will change your life as a developer...",
         "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=ONgECvZNI3o",
+        "url": "https://www.youtube.com/watch?v=bS9R6aCVEzw",
         "popularity_metrics": {
-            "views": 2719163,
-            "likes": 97359,
-            "comments": 2610
+            "views": 1308296,
+            "likes": 57210,
+            "comments": 2154
         },
-        "like_to_view_ratio": 0.0358,
-        "comment_to_view_ratio": 0.001,
+        "like_to_view_ratio": 0.0437,
+        "comment_to_view_ratio": 0.0016,
+        "country": "US"
+    },
+    {
+        "workflow": "n8n Masterclass: Build AI Agents & Automate Workflows (Beginner to Pro)",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=ZHH3sr234zY",
+        "popularity_metrics": {
+            "views": 583886,
+            "likes": 14207,
+            "comments": 418
+        },
+        "like_to_view_ratio": 0.0243,
+        "comment_to_view_ratio": 0.0007,
+        "country": "US"
+    },
+    {
+        "workflow": "Seriously, please watch this before you start learning n8n",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=ofC4OeNjDx8",
+        "popularity_metrics": {
+            "views": 334780,
+            "likes": 5812,
+            "comments": 635
+        },
+        "like_to_view_ratio": 0.0174,
+        "comment_to_view_ratio": 0.0019,
+        "country": "US"
+    },
+    {
+        "workflow": "Master 80% of n8n by Learning Just These 17 Nodes",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=tf1mnCVWJkQ",
+        "popularity_metrics": {
+            "views": 330201,
+            "likes": 9076,
+            "comments": 295
+        },
+        "like_to_view_ratio": 0.0275,
+        "comment_to_view_ratio": 0.0009,
         "country": "US"
     },
     {
@@ -95,7 +108,7 @@
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=xl7Y49yLPDs",
         "popularity_metrics": {
-            "views": 74728,
+            "views": 75201,
             "likes": 0,
             "comments": 11
         },
@@ -104,133 +117,16 @@
         "country": "US"
     },
     {
-        "workflow": "n8n Tutorial – Zero to Hero Course",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=UIf-SlmMays",
-        "popularity_metrics": {
-            "views": 1420458,
-            "likes": 11863,
-            "comments": 242
-        },
-        "like_to_view_ratio": 0.0084,
-        "comment_to_view_ratio": 0.0002,
-        "country": "US"
-    },
-    {
         "workflow": "n8n Tutorial for Beginners: How to Build AI Automations for FREE (Step-by-Step)",
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=Fy1UCBcgF2o",
         "popularity_metrics": {
-            "views": 788573,
-            "likes": 12659,
+            "views": 789241,
+            "likes": 12663,
             "comments": 289
         },
-        "like_to_view_ratio": 0.0161,
+        "like_to_view_ratio": 0.016,
         "comment_to_view_ratio": 0.0004,
-        "country": "US"
-    },
-    {
-        "workflow": "n8n Masterclass: Build AI Agents & Automate Workflows (Beginner to Pro)",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=ZHH3sr234zY",
-        "popularity_metrics": {
-            "views": 583443,
-            "likes": 14204,
-            "comments": 418
-        },
-        "like_to_view_ratio": 0.0243,
-        "comment_to_view_ratio": 0.0007,
-        "country": "US"
-    },
-    {
-        "workflow": "n8n Founder Explains: Why n8n \"Died\"",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=DjeNKby4peY",
-        "popularity_metrics": {
-            "views": 85628,
-            "likes": 756,
-            "comments": 70
-        },
-        "like_to_view_ratio": 0.0088,
-        "comment_to_view_ratio": 0.0008,
-        "country": "US"
-    },
-    {
-        "workflow": "Master 80% of n8n by Learning Just These 17 Nodes",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=tf1mnCVWJkQ",
-        "popularity_metrics": {
-            "views": 329857,
-            "likes": 9071,
-            "comments": 295
-        },
-        "like_to_view_ratio": 0.0275,
-        "comment_to_view_ratio": 0.0009,
-        "country": "US"
-    },
-    {
-        "workflow": "n8n will change your life as a developer...",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=bS9R6aCVEzw",
-        "popularity_metrics": {
-            "views": 1307703,
-            "likes": 57208,
-            "comments": 2154
-        },
-        "like_to_view_ratio": 0.0437,
-        "comment_to_view_ratio": 0.0016,
-        "country": "US"
-    },
-    {
-        "workflow": "I'll never use n8n the same......",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=s96JeuuwLzc",
-        "popularity_metrics": {
-            "views": 728196,
-            "likes": 18441,
-            "comments": 1567
-        },
-        "like_to_view_ratio": 0.0253,
-        "comment_to_view_ratio": 0.0022,
-        "country": "US"
-    },
-    {
-        "workflow": "Build your first workflow",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=0BzaIm7Fwyo",
-        "popularity_metrics": {
-            "views": 16380,
-            "likes": 163,
-            "comments": 20
-        },
-        "like_to_view_ratio": 0.01,
-        "comment_to_view_ratio": 0.0012,
-        "country": "US"
-    },
-    {
-        "workflow": "n8n Tutorial for Beginners - Full Course (+ ai agent)",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=MkFJX2wHFTE",
-        "popularity_metrics": {
-            "views": 109262,
-            "likes": 1953,
-            "comments": 78
-        },
-        "like_to_view_ratio": 0.0179,
-        "comment_to_view_ratio": 0.0007,
-        "country": "US"
-    },
-    {
-        "workflow": "The Only 12 n8n AI Automations You'll Ever Need (Steal These)",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=niHtZBNaJ58",
-        "popularity_metrics": {
-            "views": 437417,
-            "likes": 17605,
-            "comments": 139
-        },
-        "like_to_view_ratio": 0.0402,
-        "comment_to_view_ratio": 0.0003,
         "country": "US"
     },
     {
@@ -238,7 +134,7 @@
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=XXmAQYCHucw",
         "popularity_metrics": {
-            "views": 94546,
+            "views": 94570,
             "likes": 1591,
             "comments": 22
         },
@@ -247,16 +143,29 @@
         "country": "US"
     },
     {
+        "workflow": "The Only 12 n8n AI Automations You'll Ever Need (Steal These)",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=niHtZBNaJ58",
+        "popularity_metrics": {
+            "views": 437722,
+            "likes": 17611,
+            "comments": 139
+        },
+        "like_to_view_ratio": 0.0402,
+        "comment_to_view_ratio": 0.0003,
+        "country": "US"
+    },
+    {
         "workflow": "n8n for Complete Beginners: Build Your First AI Workflow in 15 Min",
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=7hafgtL3UJ0",
         "popularity_metrics": {
-            "views": 4057,
+            "views": 4074,
             "likes": 132,
             "comments": 36
         },
-        "like_to_view_ratio": 0.0325,
-        "comment_to_view_ratio": 0.0089,
+        "like_to_view_ratio": 0.0324,
+        "comment_to_view_ratio": 0.0088,
         "country": "US"
     },
     {
@@ -264,155 +173,25 @@
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=gXUIw1nvlsk",
         "popularity_metrics": {
-            "views": 151601,
+            "views": 151697,
             "likes": 2880,
-            "comments": 1038
+            "comments": 1039
         },
         "like_to_view_ratio": 0.019,
         "comment_to_view_ratio": 0.0068,
         "country": "US"
     },
     {
-        "workflow": "How I'd Learn n8n if I had to Start Over in 2026",
+        "workflow": "You NEED to Use n8n RIGHT NOW!! (Free, Local, Private)",
         "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=Fqeo8q8-nJg",
+        "url": "https://www.youtube.com/watch?v=ONgECvZNI3o",
         "popularity_metrics": {
-            "views": 365592,
-            "likes": 13361,
-            "comments": 265
+            "views": 2719830,
+            "likes": 97361,
+            "comments": 2611
         },
-        "like_to_view_ratio": 0.0365,
-        "comment_to_view_ratio": 0.0007,
-        "country": "US"
-    },
-    {
-        "workflow": "n8n Quick Start Tutorial: Build Your First AI Agent [2026]",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=GuaKeDS6UKU",
-        "popularity_metrics": {
-            "views": 567055,
-            "likes": 4550,
-            "comments": 136
-        },
-        "like_to_view_ratio": 0.008,
-        "comment_to_view_ratio": 0.0002,
-        "country": "US"
-    },
-    {
-        "workflow": "I Built the Ultimate Team of Agents in n8n  #artificialintelligence #n8n #agentgpt  #techtok #coding",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=2aC2ly7vKtM",
-        "popularity_metrics": {
-            "views": 1444658,
-            "likes": 53060,
-            "comments": 580
-        },
-        "like_to_view_ratio": 0.0367,
-        "comment_to_view_ratio": 0.0004,
-        "country": "US"
-    },
-    {
-        "workflow": "Claude Can Now Run and Build Your n8n Workflows",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=_Xh_hl5qHds",
-        "popularity_metrics": {
-            "views": 10627,
-            "likes": 72,
-            "comments": 7
-        },
-        "like_to_view_ratio": 0.0068,
-        "comment_to_view_ratio": 0.0007,
-        "country": "US"
-    },
-    {
-        "workflow": "n8n Full Course – Architect Scalable AI Automations from Scratch",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=YY-egxTQirA",
-        "popularity_metrics": {
-            "views": 198244,
-            "likes": 2130,
-            "comments": 56
-        },
-        "like_to_view_ratio": 0.0107,
-        "comment_to_view_ratio": 0.0003,
-        "country": "US"
-    },
-    {
-        "workflow": "The AI Agent Tutorial That Should've Been Your First (no code)",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=GchXMRwuWxE",
-        "popularity_metrics": {
-            "views": 450818,
-            "likes": 10581,
-            "comments": 560
-        },
-        "like_to_view_ratio": 0.0235,
-        "comment_to_view_ratio": 0.0012,
-        "country": "US"
-    },
-    {
-        "workflow": "n8n Course for Beginners – Build Complex Workflows & Master AI Integration",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=GIZzRGYpCbM",
-        "popularity_metrics": {
-            "views": 413544,
-            "likes": 5168,
-            "comments": 145
-        },
-        "like_to_view_ratio": 0.0125,
-        "comment_to_view_ratio": 0.0004,
-        "country": "US"
-    },
-    {
-        "workflow": "Claude Code Builds n8n Workflows INSTANTLY... and Better Than Me",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=4YJUHyfrTIw",
-        "popularity_metrics": {
-            "views": 81569,
-            "likes": 3344,
-            "comments": 44
-        },
-        "like_to_view_ratio": 0.041,
-        "comment_to_view_ratio": 0.0005,
-        "country": "US"
-    },
-    {
-        "workflow": "How to Build AI Agents with Claude + n8n",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=xJhBVW6CXFU",
-        "popularity_metrics": {
-            "views": 391143,
-            "likes": 2183,
-            "comments": 19
-        },
-        "like_to_view_ratio": 0.0056,
-        "comment_to_view_ratio": 0.0,
-        "country": "US"
-    },
-    {
-        "workflow": "Claude Code is Better at n8n than I am (Beginner's Guide)",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=B6k_vAjndMo",
-        "popularity_metrics": {
-            "views": 256597,
-            "likes": 6107,
-            "comments": 279
-        },
-        "like_to_view_ratio": 0.0238,
-        "comment_to_view_ratio": 0.0011,
-        "country": "US"
-    },
-    {
-        "workflow": "Stop Learning n8n in 2026...Learn THIS Instead",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=ZeJXI2MAhj0",
-        "popularity_metrics": {
-            "views": 545723,
-            "likes": 11602,
-            "comments": 500
-        },
-        "like_to_view_ratio": 0.0213,
-        "comment_to_view_ratio": 0.0009,
+        "like_to_view_ratio": 0.0358,
+        "comment_to_view_ratio": 0.001,
         "country": "US"
     },
     {
@@ -420,7 +199,7 @@
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=H5_WJxa74uE",
         "popularity_metrics": {
-            "views": 4349,
+            "views": 4421,
             "likes": 21,
             "comments": 3
         },
@@ -429,81 +208,29 @@
         "country": "US"
     },
     {
-        "workflow": "DON'T Build n8n workflows, build Agentic Workflows! (Claude Code)",
+        "workflow": "n8n Tutorial – Zero to Hero Course",
         "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=JkrH3ftxPYc",
+        "url": "https://www.youtube.com/watch?v=UIf-SlmMays",
         "popularity_metrics": {
-            "views": 407296,
-            "likes": 8507,
-            "comments": 365
+            "views": 1423163,
+            "likes": 11885,
+            "comments": 242
         },
-        "like_to_view_ratio": 0.0209,
-        "comment_to_view_ratio": 0.0009,
+        "like_to_view_ratio": 0.0084,
+        "comment_to_view_ratio": 0.0002,
         "country": "US"
     },
     {
-        "workflow": "When to use the New Agents vs A workflow with AI",
+        "workflow": "I'll never use n8n the same......",
         "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=P5x0nsY8hCg",
+        "url": "https://www.youtube.com/watch?v=s96JeuuwLzc",
         "popularity_metrics": {
-            "views": 42841,
-            "likes": 482,
-            "comments": 41
+            "views": 728609,
+            "likes": 18442,
+            "comments": 1567
         },
-        "like_to_view_ratio": 0.0113,
-        "comment_to_view_ratio": 0.001,
-        "country": "US"
-    },
-    {
-        "workflow": "Build a Whatsapp AI Agent for appointment handling (n8n Tutorial) #n8n #aiautomation",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=vcvRVlc_VFg",
-        "popularity_metrics": {
-            "views": 1700703,
-            "likes": 39056,
-            "comments": 913
-        },
-        "like_to_view_ratio": 0.023,
-        "comment_to_view_ratio": 0.0005,
-        "country": "US"
-    },
-    {
-        "workflow": "2000+ Free n8n Workflows on GitHub  👨‍💻 | Boost Your Productivity Instantly! #shorts",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=g2I5SaGTn4w",
-        "popularity_metrics": {
-            "views": 480539,
-            "likes": 8844,
-            "comments": 7430
-        },
-        "like_to_view_ratio": 0.0184,
-        "comment_to_view_ratio": 0.0155,
-        "country": "US"
-    },
-    {
-        "workflow": "Stop Learning n8n in 2026... Learn THIS Instead",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=1d77LRUS-wc",
-        "popularity_metrics": {
-            "views": 368774,
-            "likes": 8364,
-            "comments": 383
-        },
-        "like_to_view_ratio": 0.0227,
-        "comment_to_view_ratio": 0.001,
-        "country": "US"
-    },
-    {
-        "workflow": "Complete n8n Masterclass: Build Al Agents & Automate Workflows (Zero to Hero)",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=DkV7ztrhLh8",
-        "popularity_metrics": {
-            "views": 738327,
-            "likes": 18962,
-            "comments": 1099
-        },
-        "like_to_view_ratio": 0.0257,
-        "comment_to_view_ratio": 0.0015,
+        "like_to_view_ratio": 0.0253,
+        "comment_to_view_ratio": 0.0022,
         "country": "US"
     },
     {
@@ -511,7 +238,7 @@
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=Dt6u-yFEpsk",
         "popularity_metrics": {
-            "views": 327811,
+            "views": 327898,
             "likes": 5880,
             "comments": 264
         },
@@ -520,16 +247,68 @@
         "country": "US"
     },
     {
-        "workflow": "Complete n8n Masterclass [Updated for 2026]: Build Real-World Automations and AI Agents from Scratch",
+        "workflow": "n8n Apps: a front end for your workflows",
         "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=LGqaSsSLz68",
+        "url": "https://www.youtube.com/watch?v=8wCdv2edtNI",
         "popularity_metrics": {
-            "views": 272965,
-            "likes": 5376,
-            "comments": 282
+            "views": 8402,
+            "likes": 145,
+            "comments": 17
         },
-        "like_to_view_ratio": 0.0197,
-        "comment_to_view_ratio": 0.001,
+        "like_to_view_ratio": 0.0173,
+        "comment_to_view_ratio": 0.002,
+        "country": "US"
+    },
+    {
+        "workflow": "Build your first workflow",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=0BzaIm7Fwyo",
+        "popularity_metrics": {
+            "views": 16607,
+            "likes": 163,
+            "comments": 20
+        },
+        "like_to_view_ratio": 0.0098,
+        "comment_to_view_ratio": 0.0012,
+        "country": "US"
+    },
+    {
+        "workflow": "n8n Now Builds For You (n8n Assistant)",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=2T-xz4DmacE",
+        "popularity_metrics": {
+            "views": 24198,
+            "likes": 465,
+            "comments": 55
+        },
+        "like_to_view_ratio": 0.0192,
+        "comment_to_view_ratio": 0.0023,
+        "country": "US"
+    },
+    {
+        "workflow": "Build a Whatsapp AI Agent for appointment handling (n8n Tutorial) #n8n #aiautomation",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=vcvRVlc_VFg",
+        "popularity_metrics": {
+            "views": 1701761,
+            "likes": 39072,
+            "comments": 913
+        },
+        "like_to_view_ratio": 0.023,
+        "comment_to_view_ratio": 0.0005,
+        "country": "US"
+    },
+    {
+        "workflow": "When to Use an Agent vs Workflow (n8n Agents Course 2/7)",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=xhvt1cfPS68",
+        "popularity_metrics": {
+            "views": 8787,
+            "likes": 145,
+            "comments": 13
+        },
+        "like_to_view_ratio": 0.0165,
+        "comment_to_view_ratio": 0.0015,
         "country": "US"
     },
     {
@@ -537,7 +316,7 @@
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=PhVTDydFGo0",
         "popularity_metrics": {
-            "views": 34033,
+            "views": 34078,
             "likes": 429,
             "comments": 214
         },
@@ -546,42 +325,211 @@
         "country": "US"
     },
     {
-        "workflow": "When to Use an Agent vs Workflow (n8n Agents Course 2/7)",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=xhvt1cfPS68",
-        "popularity_metrics": {
-            "views": 8686,
-            "likes": 144,
-            "comments": 13
-        },
-        "like_to_view_ratio": 0.0166,
-        "comment_to_view_ratio": 0.0015,
-        "country": "US"
-    },
-    {
-        "workflow": "N8n AI Agents are INSANE!!",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=gEElEzKazYA",
-        "popularity_metrics": {
-            "views": 1317782,
-            "likes": 36112,
-            "comments": 520
-        },
-        "like_to_view_ratio": 0.0274,
-        "comment_to_view_ratio": 0.0004,
-        "country": "US"
-    },
-    {
         "workflow": "N8N Tutorial in Telugu | Vamsi Bhavani",
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=JkEcTJrr5c4",
         "popularity_metrics": {
-            "views": 31689,
-            "likes": 813,
+            "views": 31751,
+            "likes": 814,
             "comments": 40
         },
-        "like_to_view_ratio": 0.0257,
+        "like_to_view_ratio": 0.0256,
         "comment_to_view_ratio": 0.0013,
+        "country": "US"
+    },
+    {
+        "workflow": "How I'd Learn n8n if I had to Start Over in 2026",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=Fqeo8q8-nJg",
+        "popularity_metrics": {
+            "views": 366060,
+            "likes": 13372,
+            "comments": 265
+        },
+        "like_to_view_ratio": 0.0365,
+        "comment_to_view_ratio": 0.0007,
+        "country": "US"
+    },
+    {
+        "workflow": "I Built the Ultimate Team of Agents in n8n  #artificialintelligence #n8n #agentgpt  #techtok #coding",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=2aC2ly7vKtM",
+        "popularity_metrics": {
+            "views": 1444980,
+            "likes": 53068,
+            "comments": 580
+        },
+        "like_to_view_ratio": 0.0367,
+        "comment_to_view_ratio": 0.0004,
+        "country": "US"
+    },
+    {
+        "workflow": "How to Build AI Agents with Claude + n8n",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=xJhBVW6CXFU",
+        "popularity_metrics": {
+            "views": 400522,
+            "likes": 2233,
+            "comments": 20
+        },
+        "like_to_view_ratio": 0.0056,
+        "comment_to_view_ratio": 0.0,
+        "country": "US"
+    },
+    {
+        "workflow": "Claude Can Now Run and Build Your n8n Workflows",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=_Xh_hl5qHds",
+        "popularity_metrics": {
+            "views": 10731,
+            "likes": 72,
+            "comments": 7
+        },
+        "like_to_view_ratio": 0.0067,
+        "comment_to_view_ratio": 0.0007,
+        "country": "US"
+    },
+    {
+        "workflow": "n8n Automation Ideas: 10 AI Agent Workflows (No-Code) #shorts",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=Ovcl4Obf3xE",
+        "popularity_metrics": {
+            "views": 2499,
+            "likes": 4,
+            "comments": 1
+        },
+        "like_to_view_ratio": 0.0016,
+        "comment_to_view_ratio": 0.0004,
+        "country": "US"
+    },
+    {
+        "workflow": "n8n Tutorial for Beginners - Full Course (+ ai agent)",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=MkFJX2wHFTE",
+        "popularity_metrics": {
+            "views": 110072,
+            "likes": 1969,
+            "comments": 78
+        },
+        "like_to_view_ratio": 0.0179,
+        "comment_to_view_ratio": 0.0007,
+        "country": "US"
+    },
+    {
+        "workflow": "n8n automations leak enables free workflow access",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=f6ztmm-Tc68",
+        "popularity_metrics": {
+            "views": 6961,
+            "likes": 221,
+            "comments": 4
+        },
+        "like_to_view_ratio": 0.0317,
+        "comment_to_view_ratio": 0.0006,
+        "country": "US"
+    },
+    {
+        "workflow": "n8n Quick Start Tutorial: Build Your First AI Agent [2026]",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=GuaKeDS6UKU",
+        "popularity_metrics": {
+            "views": 567274,
+            "likes": 4550,
+            "comments": 136
+        },
+        "like_to_view_ratio": 0.008,
+        "comment_to_view_ratio": 0.0002,
+        "country": "US"
+    },
+    {
+        "workflow": "DON'T Build n8n workflows, build Agentic Workflows! (Claude Code)",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=JkrH3ftxPYc",
+        "popularity_metrics": {
+            "views": 407453,
+            "likes": 8509,
+            "comments": 365
+        },
+        "like_to_view_ratio": 0.0209,
+        "comment_to_view_ratio": 0.0009,
+        "country": "US"
+    },
+    {
+        "workflow": "n8n's AI Assistant Built My Workflow (Insane)",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=OAUT5e_O8GI",
+        "popularity_metrics": {
+            "views": 2434,
+            "likes": 20,
+            "comments": 1
+        },
+        "like_to_view_ratio": 0.0082,
+        "comment_to_view_ratio": 0.0004,
+        "country": "US"
+    },
+    {
+        "workflow": "n8n Founder Explains: Why n8n \"Died\"",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=DjeNKby4peY",
+        "popularity_metrics": {
+            "views": 100077,
+            "likes": 842,
+            "comments": 82
+        },
+        "like_to_view_ratio": 0.0084,
+        "comment_to_view_ratio": 0.0008,
+        "country": "US"
+    },
+    {
+        "workflow": "n8n AI Automation Roadmap 2027 | How to Build AI Workflows and Start Automating | Simplilearn",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=-HV4I5_NqWw",
+        "popularity_metrics": {
+            "views": 63466,
+            "likes": 397,
+            "comments": 3
+        },
+        "like_to_view_ratio": 0.0063,
+        "comment_to_view_ratio": 0.0,
+        "country": "US"
+    },
+    {
+        "workflow": "2000+ Free n8n Workflows on GitHub  👨‍💻 | Boost Your Productivity Instantly! #shorts",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=g2I5SaGTn4w",
+        "popularity_metrics": {
+            "views": 480658,
+            "likes": 8844,
+            "comments": 7431
+        },
+        "like_to_view_ratio": 0.0184,
+        "comment_to_view_ratio": 0.0155,
+        "country": "US"
+    },
+    {
+        "workflow": "Build N8N Automations 10x Faster with Claude + MCP  #automations #claude #n8n #mcp",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=WBKbxIwhUa0",
+        "popularity_metrics": {
+            "views": 88959,
+            "likes": 1912,
+            "comments": 428
+        },
+        "like_to_view_ratio": 0.0215,
+        "comment_to_view_ratio": 0.0048,
+        "country": "US"
+    },
+    {
+        "workflow": "Stop Learning n8n in 2026...Learn THIS Instead",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=ZeJXI2MAhj0",
+        "popularity_metrics": {
+            "views": 546168,
+            "likes": 11607,
+            "comments": 500
+        },
+        "like_to_view_ratio": 0.0213,
+        "comment_to_view_ratio": 0.0009,
         "country": "US"
     },
     {
@@ -589,8 +537,8 @@
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=OpUGl4gBHAU",
         "popularity_metrics": {
-            "views": 389285,
-            "likes": 9224,
+            "views": 389755,
+            "likes": 9230,
             "comments": 496
         },
         "like_to_view_ratio": 0.0237,
@@ -598,120 +546,120 @@
         "country": "US"
     },
     {
-        "workflow": "Ultimate n8n Course: Beginner to Pro in 17 Hours (2026)",
+        "workflow": "Claude Code Builds n8n Workflows INSTANTLY... and Better Than Me",
         "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=TZ43SRdTMs0",
+        "url": "https://www.youtube.com/watch?v=4YJUHyfrTIw",
         "popularity_metrics": {
-            "views": 133758,
-            "likes": 3952,
-            "comments": 341
+            "views": 81711,
+            "likes": 3347,
+            "comments": 45
         },
-        "like_to_view_ratio": 0.0295,
-        "comment_to_view_ratio": 0.0025,
+        "like_to_view_ratio": 0.041,
+        "comment_to_view_ratio": 0.0006,
         "country": "US"
     },
     {
-        "workflow": "n8n for Beginners: Build Your First Automated Workflow Today!",
+        "workflow": "Free n8n Workflows ഒറ്റ Click-ൽ! 14,000+ Templates #n8n",
         "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=0R6oMEH8u7s",
+        "url": "https://www.youtube.com/watch?v=ixgnBBbrL58",
         "popularity_metrics": {
-            "views": 14832,
-            "likes": 381,
-            "comments": 17
+            "views": 227610,
+            "likes": 1066,
+            "comments": 35
         },
-        "like_to_view_ratio": 0.0257,
+        "like_to_view_ratio": 0.0047,
+        "comment_to_view_ratio": 0.0002,
+        "country": "US"
+    },
+    {
+        "workflow": "I switched from n8n workflows to agentic workflows (Claude Code) - here's why...",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=Vc3I-8eQ7rA",
+        "popularity_metrics": {
+            "views": 25236,
+            "likes": 465,
+            "comments": 26
+        },
+        "like_to_view_ratio": 0.0184,
+        "comment_to_view_ratio": 0.001,
+        "country": "US"
+    },
+    {
+        "workflow": "n8n Full Course – Architect Scalable AI Automations from Scratch",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=YY-egxTQirA",
+        "popularity_metrics": {
+            "views": 198774,
+            "likes": 2132,
+            "comments": 56
+        },
+        "like_to_view_ratio": 0.0107,
+        "comment_to_view_ratio": 0.0003,
+        "country": "US"
+    },
+    {
+        "workflow": "Stop Learning n8n in 2026... Learn THIS Instead",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=1d77LRUS-wc",
+        "popularity_metrics": {
+            "views": 369429,
+            "likes": 8377,
+            "comments": 383
+        },
+        "like_to_view_ratio": 0.0227,
+        "comment_to_view_ratio": 0.001,
+        "country": "US"
+    },
+    {
+        "workflow": "n8n with Claude - When You Actually Need AI in a Workflow",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=gYzTn3l7MuY",
+        "popularity_metrics": {
+            "views": 18275,
+            "likes": 15,
+            "comments": 13
+        },
+        "like_to_view_ratio": 0.0008,
+        "comment_to_view_ratio": 0.0007,
+        "country": "US"
+    },
+    {
+        "workflow": "Unlock 10,000+ n8n Templates in Seconds! Automate anything just Copy-Paste Any Workflow #n8n",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=Ba-qCCmaR8U",
+        "popularity_metrics": {
+            "views": 149100,
+            "likes": 0,
+            "comments": 124
+        },
+        "like_to_view_ratio": 0.0,
+        "comment_to_view_ratio": 0.0008,
+        "country": "US"
+    },
+    {
+        "workflow": "Claude Code is Better at n8n than I am (Beginner's Guide)",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=B6k_vAjndMo",
+        "popularity_metrics": {
+            "views": 256732,
+            "likes": 6107,
+            "comments": 279
+        },
+        "like_to_view_ratio": 0.0238,
         "comment_to_view_ratio": 0.0011,
         "country": "US"
-    },
-    {
-        "workflow": "N8N Full Course: Build AI Automations in 2026 (For Beginners)",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=7_PeuTsx7UM",
-        "popularity_metrics": {
-            "views": 433816,
-            "likes": 12919,
-            "comments": 583
-        },
-        "like_to_view_ratio": 0.0298,
-        "comment_to_view_ratio": 0.0013,
-        "country": "US"
-    },
-    {
-        "workflow": "Build Workflows Without Learning n8n (with Claude)",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=i3j3kyX5kjI",
-        "popularity_metrics": {
-            "views": 14918,
-            "likes": 266,
-            "comments": 14
-        },
-        "like_to_view_ratio": 0.0178,
-        "comment_to_view_ratio": 0.0009,
-        "country": "US"
-    },
-    {
-        "workflow": "n8n Complete Course (Beginner to Advanced) | Build a Production-Ready WhatsApp Automation Project",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=atxlF8xrsI0",
-        "popularity_metrics": {
-            "views": 57850,
-            "likes": 504,
-            "comments": 44
-        },
-        "like_to_view_ratio": 0.0087,
-        "comment_to_view_ratio": 0.0008,
-        "country": "IN"
     },
     {
         "workflow": "n8n Explained In 2 Minutes",
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=_Wf0NikMyAA",
         "popularity_metrics": {
-            "views": 428182,
-            "likes": 6839,
-            "comments": 84
+            "views": 429572,
+            "likes": 6846,
+            "comments": 85
         },
-        "like_to_view_ratio": 0.016,
+        "like_to_view_ratio": 0.0159,
         "comment_to_view_ratio": 0.0002,
-        "country": "IN"
-    },
-    {
-        "workflow": "n8n Tutorial for Beginners - Full Course (+ ai agent)",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=MkFJX2wHFTE",
-        "popularity_metrics": {
-            "views": 109262,
-            "likes": 1953,
-            "comments": 78
-        },
-        "like_to_view_ratio": 0.0179,
-        "comment_to_view_ratio": 0.0007,
-        "country": "IN"
-    },
-    {
-        "workflow": "n8n Tutorial – Zero to Hero Course",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=UIf-SlmMays",
-        "popularity_metrics": {
-            "views": 1420458,
-            "likes": 11863,
-            "comments": 242
-        },
-        "like_to_view_ratio": 0.0084,
-        "comment_to_view_ratio": 0.0002,
-        "country": "IN"
-    },
-    {
-        "workflow": "n8n Tutorial for Beginners 2026  | Build Your AI Agent",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=5lNy7mOuIlM",
-        "popularity_metrics": {
-            "views": 108096,
-            "likes": 1391,
-            "comments": 82
-        },
-        "like_to_view_ratio": 0.0129,
-        "comment_to_view_ratio": 0.0008,
         "country": "IN"
     },
     {
@@ -719,37 +667,11 @@
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=ZHH3sr234zY",
         "popularity_metrics": {
-            "views": 583443,
-            "likes": 14204,
+            "views": 583886,
+            "likes": 14207,
             "comments": 418
         },
         "like_to_view_ratio": 0.0243,
-        "comment_to_view_ratio": 0.0007,
-        "country": "IN"
-    },
-    {
-        "workflow": "Complete n8n Masterclass: Build Al Agents & Automate Workflows (Zero to Hero)",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=DkV7ztrhLh8",
-        "popularity_metrics": {
-            "views": 738327,
-            "likes": 18962,
-            "comments": 1099
-        },
-        "like_to_view_ratio": 0.0257,
-        "comment_to_view_ratio": 0.0015,
-        "country": "IN"
-    },
-    {
-        "workflow": "How to build n8n AI automation | what is Workflow automation",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=H5_WJxa74uE",
-        "popularity_metrics": {
-            "views": 4349,
-            "likes": 21,
-            "comments": 3
-        },
-        "like_to_view_ratio": 0.0048,
         "comment_to_view_ratio": 0.0007,
         "country": "IN"
     },
@@ -758,12 +680,51 @@
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=4cQWJViybAQ",
         "popularity_metrics": {
-            "views": 1047459,
-            "likes": 11027,
-            "comments": 262
+            "views": 1047717,
+            "likes": 11029,
+            "comments": 263
         },
         "like_to_view_ratio": 0.0105,
         "comment_to_view_ratio": 0.0003,
+        "country": "IN"
+    },
+    {
+        "workflow": "How to build n8n AI automation | what is Workflow automation",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=H5_WJxa74uE",
+        "popularity_metrics": {
+            "views": 4421,
+            "likes": 21,
+            "comments": 3
+        },
+        "like_to_view_ratio": 0.0048,
+        "comment_to_view_ratio": 0.0007,
+        "country": "IN"
+    },
+    {
+        "workflow": "n8n Complete Course (Beginner to Advanced) | Build a Production-Ready WhatsApp Automation Project",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=atxlF8xrsI0",
+        "popularity_metrics": {
+            "views": 59200,
+            "likes": 519,
+            "comments": 45
+        },
+        "like_to_view_ratio": 0.0088,
+        "comment_to_view_ratio": 0.0008,
+        "country": "IN"
+    },
+    {
+        "workflow": "Master the NEW n8n AI Workflow Builder in Just 10 Minutes",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=dZrP2X4zCGk",
+        "popularity_metrics": {
+            "views": 7403,
+            "likes": 100,
+            "comments": 10
+        },
+        "like_to_view_ratio": 0.0135,
+        "comment_to_view_ratio": 0.0014,
         "country": "IN"
     },
     {
@@ -771,8 +732,8 @@
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=tf1mnCVWJkQ",
         "popularity_metrics": {
-            "views": 329857,
-            "likes": 9071,
+            "views": 330201,
+            "likes": 9076,
             "comments": 295
         },
         "like_to_view_ratio": 0.0275,
@@ -784,8 +745,8 @@
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=vcvRVlc_VFg",
         "popularity_metrics": {
-            "views": 1700703,
-            "likes": 39056,
+            "views": 1701761,
+            "likes": 39072,
             "comments": 913
         },
         "like_to_view_ratio": 0.023,
@@ -793,142 +754,12 @@
         "country": "IN"
     },
     {
-        "workflow": "Complete n8n Masterclass [Updated for 2026]: Build Real-World Automations and AI Agents from Scratch",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=LGqaSsSLz68",
-        "popularity_metrics": {
-            "views": 272965,
-            "likes": 5376,
-            "comments": 282
-        },
-        "like_to_view_ratio": 0.0197,
-        "comment_to_view_ratio": 0.001,
-        "country": "IN"
-    },
-    {
-        "workflow": "Automating Faceless Shorts with AI (No Code + n8n Template)",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=zSkv2ydB54M",
-        "popularity_metrics": {
-            "views": 273326,
-            "likes": 6273,
-            "comments": 227
-        },
-        "like_to_view_ratio": 0.023,
-        "comment_to_view_ratio": 0.0008,
-        "country": "IN"
-    },
-    {
-        "workflow": "n8n for Beginners: Build Your First Automated Workflow Today!",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=0R6oMEH8u7s",
-        "popularity_metrics": {
-            "views": 14832,
-            "likes": 381,
-            "comments": 17
-        },
-        "like_to_view_ratio": 0.0257,
-        "comment_to_view_ratio": 0.0011,
-        "country": "IN"
-    },
-    {
-        "workflow": "Master the NEW n8n AI Workflow Builder in Just 10 Minutes",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=dZrP2X4zCGk",
-        "popularity_metrics": {
-            "views": 7384,
-            "likes": 100,
-            "comments": 10
-        },
-        "like_to_view_ratio": 0.0135,
-        "comment_to_view_ratio": 0.0014,
-        "country": "IN"
-    },
-    {
-        "workflow": "n8n Full Course – Architect Scalable AI Automations from Scratch",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=YY-egxTQirA",
-        "popularity_metrics": {
-            "views": 198244,
-            "likes": 2130,
-            "comments": 56
-        },
-        "like_to_view_ratio": 0.0107,
-        "comment_to_view_ratio": 0.0003,
-        "country": "IN"
-    },
-    {
-        "workflow": "How to Automate ANYTHING with AI (N8N Tutorial)",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=OpUGl4gBHAU",
-        "popularity_metrics": {
-            "views": 389285,
-            "likes": 9224,
-            "comments": 496
-        },
-        "like_to_view_ratio": 0.0237,
-        "comment_to_view_ratio": 0.0013,
-        "country": "IN"
-    },
-    {
-        "workflow": "n8n Full Course for Beginners (2026) | Build AI Agents & Automate Anything Without Code",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=TI7ASeGkkYI",
-        "popularity_metrics": {
-            "views": 94583,
-            "likes": 2712,
-            "comments": 149
-        },
-        "like_to_view_ratio": 0.0287,
-        "comment_to_view_ratio": 0.0016,
-        "country": "IN"
-    },
-    {
-        "workflow": "Step-by-Step guide to install n8n locally and Create a simple AI chatbot(தமிழ்)🤑🤖🤯 #ai #n8n #aiagent",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=wUMiwa2xsJs",
-        "popularity_metrics": {
-            "views": 127784,
-            "likes": 2642,
-            "comments": 209
-        },
-        "like_to_view_ratio": 0.0207,
-        "comment_to_view_ratio": 0.0016,
-        "country": "IN"
-    },
-    {
-        "workflow": "n8n Tutorial for Beginners in 2026: How to Build AI Agents",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=xl7Y49yLPDs",
-        "popularity_metrics": {
-            "views": 74728,
-            "likes": 0,
-            "comments": 11
-        },
-        "like_to_view_ratio": 0.0,
-        "comment_to_view_ratio": 0.0001,
-        "country": "IN"
-    },
-    {
-        "workflow": "n8n Tutorial: How to Use It in Real Projects",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=vkI8BdsLcXg",
-        "popularity_metrics": {
-            "views": 58466,
-            "likes": 2232,
-            "comments": 127
-        },
-        "like_to_view_ratio": 0.0382,
-        "comment_to_view_ratio": 0.0022,
-        "country": "IN"
-    },
-    {
         "workflow": "The Only 12 n8n AI Automations You'll Ever Need (Steal These)",
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=niHtZBNaJ58",
         "popularity_metrics": {
-            "views": 437417,
-            "likes": 17605,
+            "views": 437722,
+            "likes": 17611,
             "comments": 139
         },
         "like_to_view_ratio": 0.0402,
@@ -936,25 +767,12 @@
         "country": "IN"
     },
     {
-        "workflow": "Build Your First AI Agent with n8n IN 30 Minutes | (NO CODING)",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=DbU5FXpd6xI",
-        "popularity_metrics": {
-            "views": 155932,
-            "likes": 3680,
-            "comments": 235
-        },
-        "like_to_view_ratio": 0.0236,
-        "comment_to_view_ratio": 0.0015,
-        "country": "IN"
-    },
-    {
         "workflow": "n8n will change your life as a developer...",
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=bS9R6aCVEzw",
         "popularity_metrics": {
-            "views": 1307703,
-            "likes": 57208,
+            "views": 1308296,
+            "likes": 57210,
             "comments": 2154
         },
         "like_to_view_ratio": 0.0437,
@@ -962,159 +780,29 @@
         "country": "IN"
     },
     {
-        "workflow": "Master 80% of n8n in 36 Minutes",
+        "workflow": "n8n Tutorial for Beginners - Full Course (+ ai agent)",
         "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=e3OV3LnrS7o",
+        "url": "https://www.youtube.com/watch?v=MkFJX2wHFTE",
         "popularity_metrics": {
-            "views": 897257,
-            "likes": 17189,
-            "comments": 591
+            "views": 110072,
+            "likes": 1969,
+            "comments": 78
         },
-        "like_to_view_ratio": 0.0192,
+        "like_to_view_ratio": 0.0179,
         "comment_to_view_ratio": 0.0007,
         "country": "IN"
     },
     {
-        "workflow": "Stop Building n8n WorkFlows (This Claude MCP Does It INSTANTLY)",
+        "workflow": "n8n Tutorial for Beginners 2026  | Build Your AI Agent",
         "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=5aQYnNBC6NM",
+        "url": "https://www.youtube.com/watch?v=5lNy7mOuIlM",
         "popularity_metrics": {
-            "views": 30634,
-            "likes": 613,
-            "comments": 16
+            "views": 108846,
+            "likes": 1393,
+            "comments": 82
         },
-        "like_to_view_ratio": 0.02,
-        "comment_to_view_ratio": 0.0005,
-        "country": "IN"
-    },
-    {
-        "workflow": "Create Your Own Automation With N8N - Complete Tutorial in Tamil | AI Coach John",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=B-c5k52z82k",
-        "popularity_metrics": {
-            "views": 105150,
-            "likes": 2867,
-            "comments": 164
-        },
-        "like_to_view_ratio": 0.0273,
-        "comment_to_view_ratio": 0.0016,
-        "country": "IN"
-    },
-    {
-        "workflow": "n8n Full Course 2027: Beginner to Advanced + 6 AI Automation Projects (12 Hours)",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=PZUVLI0YSq4",
-        "popularity_metrics": {
-            "views": 47044,
-            "likes": 744,
-            "comments": 45
-        },
-        "like_to_view_ratio": 0.0158,
-        "comment_to_view_ratio": 0.001,
-        "country": "IN"
-    },
-    {
-        "workflow": "Build 3 Real Automations with Gmail, Sheets & AI Agents in n8n 🤯",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=aWZWooTEOMU",
-        "popularity_metrics": {
-            "views": 19591,
-            "likes": 495,
-            "comments": 61
-        },
-        "like_to_view_ratio": 0.0253,
-        "comment_to_view_ratio": 0.0031,
-        "country": "IN"
-    },
-    {
-        "workflow": "This AI Workflow Prints MONEY — n8n + ChatGPT + Automation Explained",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=kEW9vQiDQeI",
-        "popularity_metrics": {
-            "views": 293678,
-            "likes": 11859,
-            "comments": 536
-        },
-        "like_to_view_ratio": 0.0404,
-        "comment_to_view_ratio": 0.0018,
-        "country": "IN"
-    },
-    {
-        "workflow": "n8n Full Course Masterclass 2026 - Part 1/2 | Installation, Core Nodes, Data, & Error Handling",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=HaSaDsn3AMg",
-        "popularity_metrics": {
-            "views": 543183,
-            "likes": 6117,
-            "comments": 290
-        },
-        "like_to_view_ratio": 0.0113,
-        "comment_to_view_ratio": 0.0005,
-        "country": "IN"
-    },
-    {
-        "workflow": "n8n Complete Course (Beginner to Advanced) | WhatsApp Automation Project",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=zQM2HgNTBCs",
-        "popularity_metrics": {
-            "views": 1260495,
-            "likes": 37980,
-            "comments": 2247
-        },
-        "like_to_view_ratio": 0.0301,
-        "comment_to_view_ratio": 0.0018,
-        "country": "IN"
-    },
-    {
-        "workflow": "DON'T Build n8n workflows, build Agentic Workflows! (Claude Code)",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=JkrH3ftxPYc",
-        "popularity_metrics": {
-            "views": 407296,
-            "likes": 8507,
-            "comments": 365
-        },
-        "like_to_view_ratio": 0.0209,
-        "comment_to_view_ratio": 0.0009,
-        "country": "IN"
-    },
-    {
-        "workflow": "n8n Tutorial for Beginners: How to Build AI Automations for FREE (Step-by-Step)",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=Fy1UCBcgF2o",
-        "popularity_metrics": {
-            "views": 788573,
-            "likes": 12659,
-            "comments": 289
-        },
-        "like_to_view_ratio": 0.0161,
-        "comment_to_view_ratio": 0.0004,
-        "country": "IN"
-    },
-    {
-        "workflow": "n8n Tutorial for Beginners - Build Your First Free AI Agent",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=lAt_7Fx_tEs",
-        "popularity_metrics": {
-            "views": 143032,
-            "likes": 3877,
-            "comments": 105
-        },
-        "like_to_view_ratio": 0.0271,
-        "comment_to_view_ratio": 0.0007,
-        "country": "IN"
-    },
-    {
-        "workflow": "Build your first workflow",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=0BzaIm7Fwyo",
-        "popularity_metrics": {
-            "views": 16380,
-            "likes": 163,
-            "comments": 20
-        },
-        "like_to_view_ratio": 0.01,
-        "comment_to_view_ratio": 0.0012,
+        "like_to_view_ratio": 0.0128,
+        "comment_to_view_ratio": 0.0008,
         "country": "IN"
     },
     {
@@ -1122,7 +810,7 @@
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=Ba-qCCmaR8U",
         "popularity_metrics": {
-            "views": 148954,
+            "views": 149100,
             "likes": 0,
             "comments": 124
         },
@@ -1131,107 +819,29 @@
         "country": "IN"
     },
     {
-        "workflow": "N8N Full Course: Build AI Automations in 2026 (For Beginners)",
+        "workflow": "n8n Tutorial for Beginners in 2026: How to Build AI Agents",
         "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=7_PeuTsx7UM",
+        "url": "https://www.youtube.com/watch?v=xl7Y49yLPDs",
         "popularity_metrics": {
-            "views": 433816,
-            "likes": 12919,
-            "comments": 583
+            "views": 75201,
+            "likes": 0,
+            "comments": 11
         },
-        "like_to_view_ratio": 0.0298,
-        "comment_to_view_ratio": 0.0013,
-        "country": "IN"
-    },
-    {
-        "workflow": "n8n Quick Start Tutorial: Build Your First AI Agent [2026]",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=GuaKeDS6UKU",
-        "popularity_metrics": {
-            "views": 567055,
-            "likes": 4550,
-            "comments": 136
-        },
-        "like_to_view_ratio": 0.008,
-        "comment_to_view_ratio": 0.0002,
-        "country": "IN"
-    },
-    {
-        "workflow": "I Built the Ultimate Team of Agents in n8n  #artificialintelligence #n8n #agentgpt  #techtok #coding",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=2aC2ly7vKtM",
-        "popularity_metrics": {
-            "views": 1444658,
-            "likes": 53060,
-            "comments": 580
-        },
-        "like_to_view_ratio": 0.0367,
-        "comment_to_view_ratio": 0.0004,
-        "country": "IN"
-    },
-    {
-        "workflow": "You NEED to Use n8n RIGHT NOW!! (Free, Local, Private)",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=ONgECvZNI3o",
-        "popularity_metrics": {
-            "views": 2719163,
-            "likes": 97359,
-            "comments": 2610
-        },
-        "like_to_view_ratio": 0.0358,
-        "comment_to_view_ratio": 0.001,
-        "country": "IN"
-    },
-    {
-        "workflow": "What is n8n? | How to Build AI Agents with n8n | IIM Skills #n8n #n8nworkflow #iimskills",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=uExiCjjqKUE",
-        "popularity_metrics": {
-            "views": 32207,
-            "likes": 237,
-            "comments": 4
-        },
-        "like_to_view_ratio": 0.0074,
+        "like_to_view_ratio": 0.0,
         "comment_to_view_ratio": 0.0001,
         "country": "IN"
     },
     {
-        "workflow": "How to Build n8n Workflows with Joule Studio",
+        "workflow": "n8n Tutorial – Zero to Hero Course",
         "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=ne0u3-Y_M6Q",
+        "url": "https://www.youtube.com/watch?v=UIf-SlmMays",
         "popularity_metrics": {
-            "views": 4100,
-            "likes": 48,
-            "comments": 0
+            "views": 1423163,
+            "likes": 11885,
+            "comments": 242
         },
-        "like_to_view_ratio": 0.0117,
-        "comment_to_view_ratio": 0.0,
-        "country": "IN"
-    },
-    {
-        "workflow": "How I'd Learn n8n if I had to Start Over in 2026",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=Fqeo8q8-nJg",
-        "popularity_metrics": {
-            "views": 365592,
-            "likes": 13361,
-            "comments": 265
-        },
-        "like_to_view_ratio": 0.0365,
-        "comment_to_view_ratio": 0.0007,
-        "country": "IN"
-    },
-    {
-        "workflow": "Complete AI Automation using n8n | Build Your First Automation From Scratch in Bangla",
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=ALde_wE8D8w",
-        "popularity_metrics": {
-            "views": 327499,
-            "likes": 13160,
-            "comments": 437
-        },
-        "like_to_view_ratio": 0.0402,
-        "comment_to_view_ratio": 0.0013,
+        "like_to_view_ratio": 0.0084,
+        "comment_to_view_ratio": 0.0002,
         "country": "IN"
     },
     {
@@ -1239,12 +849,246 @@
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=JkEcTJrr5c4",
         "popularity_metrics": {
-            "views": 31689,
-            "likes": 813,
+            "views": 31751,
+            "likes": 814,
             "comments": 40
         },
-        "like_to_view_ratio": 0.0257,
+        "like_to_view_ratio": 0.0256,
         "comment_to_view_ratio": 0.0013,
+        "country": "IN"
+    },
+    {
+        "workflow": "What is n8n? | How to Build AI Agents with n8n | IIM Skills #n8n #n8nworkflow #iimskills",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=uExiCjjqKUE",
+        "popularity_metrics": {
+            "views": 32627,
+            "likes": 239,
+            "comments": 4
+        },
+        "like_to_view_ratio": 0.0073,
+        "comment_to_view_ratio": 0.0001,
+        "country": "IN"
+    },
+    {
+        "workflow": "How to Automate ANYTHING with AI (N8N Tutorial)",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=OpUGl4gBHAU",
+        "popularity_metrics": {
+            "views": 389755,
+            "likes": 9230,
+            "comments": 496
+        },
+        "like_to_view_ratio": 0.0237,
+        "comment_to_view_ratio": 0.0013,
+        "country": "IN"
+    },
+    {
+        "workflow": "Complete n8n Masterclass: Build Al Agents & Automate Workflows (Zero to Hero)",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=DkV7ztrhLh8",
+        "popularity_metrics": {
+            "views": 739191,
+            "likes": 18969,
+            "comments": 1100
+        },
+        "like_to_view_ratio": 0.0257,
+        "comment_to_view_ratio": 0.0015,
+        "country": "IN"
+    },
+    {
+        "workflow": "Free n8n Workflows ഒറ്റ Click-ൽ! 14,000+ Templates #n8n",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=ixgnBBbrL58",
+        "popularity_metrics": {
+            "views": 227610,
+            "likes": 1066,
+            "comments": 35
+        },
+        "like_to_view_ratio": 0.0047,
+        "comment_to_view_ratio": 0.0002,
+        "country": "IN"
+    },
+    {
+        "workflow": "How to Build AI Agents with Claude + n8n",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=xJhBVW6CXFU",
+        "popularity_metrics": {
+            "views": 400522,
+            "likes": 2233,
+            "comments": 20
+        },
+        "like_to_view_ratio": 0.0056,
+        "comment_to_view_ratio": 0.0,
+        "country": "IN"
+    },
+    {
+        "workflow": "Complete n8n Masterclass [Updated for 2026]: Build Real-World Automations and AI Agents from Scratch",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=LGqaSsSLz68",
+        "popularity_metrics": {
+            "views": 274339,
+            "likes": 5382,
+            "comments": 282
+        },
+        "like_to_view_ratio": 0.0196,
+        "comment_to_view_ratio": 0.001,
+        "country": "IN"
+    },
+    {
+        "workflow": "What is n8n | AI Automation | Use Cases & Real Examples #n8n #chatgpt #ai",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=uXo6Env0ZwI",
+        "popularity_metrics": {
+            "views": 166850,
+            "likes": 3823,
+            "comments": 19
+        },
+        "like_to_view_ratio": 0.0229,
+        "comment_to_view_ratio": 0.0001,
+        "country": "IN"
+    },
+    {
+        "workflow": "n8n Tutorial for Beginners: How to Build AI Automations for FREE (Step-by-Step)",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=Fy1UCBcgF2o",
+        "popularity_metrics": {
+            "views": 789241,
+            "likes": 12663,
+            "comments": 289
+        },
+        "like_to_view_ratio": 0.016,
+        "comment_to_view_ratio": 0.0004,
+        "country": "IN"
+    },
+    {
+        "workflow": "n8n Automation Ideas: 10 AI Agent Workflows (No-Code) #shorts",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=Ovcl4Obf3xE",
+        "popularity_metrics": {
+            "views": 2499,
+            "likes": 4,
+            "comments": 1
+        },
+        "like_to_view_ratio": 0.0016,
+        "comment_to_view_ratio": 0.0004,
+        "country": "IN"
+    },
+    {
+        "workflow": "Master 80% of n8n in 36 Minutes",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=e3OV3LnrS7o",
+        "popularity_metrics": {
+            "views": 898309,
+            "likes": 17197,
+            "comments": 591
+        },
+        "like_to_view_ratio": 0.0191,
+        "comment_to_view_ratio": 0.0007,
+        "country": "IN"
+    },
+    {
+        "workflow": "n8n automations leak enables free workflow access",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=f6ztmm-Tc68",
+        "popularity_metrics": {
+            "views": 6961,
+            "likes": 221,
+            "comments": 4
+        },
+        "like_to_view_ratio": 0.0317,
+        "comment_to_view_ratio": 0.0006,
+        "country": "IN"
+    },
+    {
+        "workflow": "Automating Faceless Shorts with AI (No Code + n8n Template)",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=zSkv2ydB54M",
+        "popularity_metrics": {
+            "views": 273492,
+            "likes": 6273,
+            "comments": 227
+        },
+        "like_to_view_ratio": 0.0229,
+        "comment_to_view_ratio": 0.0008,
+        "country": "IN"
+    },
+    {
+        "workflow": "How to Automate Your YouTube Channel with AI (n8n Workflow)",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=O6ukkzoQlD0",
+        "popularity_metrics": {
+            "views": 57491,
+            "likes": 1404,
+            "comments": 46
+        },
+        "like_to_view_ratio": 0.0244,
+        "comment_to_view_ratio": 0.0008,
+        "country": "IN"
+    },
+    {
+        "workflow": "n8n AI Automation Roadmap 2027 | How to Build AI Workflows and Start Automating | Simplilearn",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=-HV4I5_NqWw",
+        "popularity_metrics": {
+            "views": 63466,
+            "likes": 397,
+            "comments": 3
+        },
+        "like_to_view_ratio": 0.0063,
+        "comment_to_view_ratio": 0.0,
+        "country": "IN"
+    },
+    {
+        "workflow": "n8n Tutorial: How to Use It in Real Projects",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=vkI8BdsLcXg",
+        "popularity_metrics": {
+            "views": 58508,
+            "likes": 2233,
+            "comments": 127
+        },
+        "like_to_view_ratio": 0.0382,
+        "comment_to_view_ratio": 0.0022,
+        "country": "IN"
+    },
+    {
+        "workflow": "n8n for Beginners: Build Your First Automated Workflow Today!",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=0R6oMEH8u7s",
+        "popularity_metrics": {
+            "views": 14892,
+            "likes": 382,
+            "comments": 17
+        },
+        "like_to_view_ratio": 0.0257,
+        "comment_to_view_ratio": 0.0011,
+        "country": "IN"
+    },
+    {
+        "workflow": "10 n8n Workflows to Automate Your Entire Business!",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=PhVTDydFGo0",
+        "popularity_metrics": {
+            "views": 34078,
+            "likes": 429,
+            "comments": 214
+        },
+        "like_to_view_ratio": 0.0126,
+        "comment_to_view_ratio": 0.0063,
+        "country": "IN"
+    },
+    {
+        "workflow": "n8n Full Course – Architect Scalable AI Automations from Scratch",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=YY-egxTQirA",
+        "popularity_metrics": {
+            "views": 198774,
+            "likes": 2132,
+            "comments": 56
+        },
+        "like_to_view_ratio": 0.0107,
+        "comment_to_view_ratio": 0.0003,
         "country": "IN"
     },
     {
@@ -1252,51 +1096,207 @@
         "platform": "YouTube",
         "url": "https://www.youtube.com/watch?v=g2I5SaGTn4w",
         "popularity_metrics": {
-            "views": 480539,
+            "views": 480658,
             "likes": 8844,
-            "comments": 7430
+            "comments": 7431
         },
         "like_to_view_ratio": 0.0184,
         "comment_to_view_ratio": 0.0155,
         "country": "IN"
     },
     {
-        "workflow": "N8n AI Agents are INSANE!!",
+        "workflow": "Complete AI Automation using n8n | Build Your First Automation From Scratch in Bangla",
         "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=gEElEzKazYA",
+        "url": "https://www.youtube.com/watch?v=ALde_wE8D8w",
         "popularity_metrics": {
-            "views": 1317782,
-            "likes": 36112,
-            "comments": 520
+            "views": 328536,
+            "likes": 13195,
+            "comments": 438
         },
-        "like_to_view_ratio": 0.0274,
-        "comment_to_view_ratio": 0.0004,
+        "like_to_view_ratio": 0.0402,
+        "comment_to_view_ratio": 0.0013,
         "country": "IN"
     },
     {
-        "workflow": "Claude Code Builds n8n Workflows INSTANTLY... and Better Than Me",
+        "workflow": "Build N8N Automations 10x Faster with Claude + MCP  #automations #claude #n8n #mcp",
         "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=4YJUHyfrTIw",
+        "url": "https://www.youtube.com/watch?v=WBKbxIwhUa0",
         "popularity_metrics": {
-            "views": 81569,
-            "likes": 3344,
-            "comments": 44
+            "views": 88959,
+            "likes": 1912,
+            "comments": 428
         },
-        "like_to_view_ratio": 0.041,
-        "comment_to_view_ratio": 0.0005,
+        "like_to_view_ratio": 0.0215,
+        "comment_to_view_ratio": 0.0048,
         "country": "IN"
     },
     {
-        "workflow": "I'll never use n8n the same......",
+        "workflow": "n8n Full Course for Beginners (2026) | Build AI Agents & Automate Anything Without Code",
         "platform": "YouTube",
-        "url": "https://www.youtube.com/watch?v=s96JeuuwLzc",
+        "url": "https://www.youtube.com/watch?v=TI7ASeGkkYI",
         "popularity_metrics": {
-            "views": 728196,
-            "likes": 18441,
-            "comments": 1567
+            "views": 94928,
+            "likes": 2717,
+            "comments": 149
         },
-        "like_to_view_ratio": 0.0253,
-        "comment_to_view_ratio": 0.0022,
+        "like_to_view_ratio": 0.0286,
+        "comment_to_view_ratio": 0.0016,
+        "country": "IN"
+    },
+    {
+        "workflow": "When to Use an Agent vs Workflow (n8n Agents Course 2/7)",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=xhvt1cfPS68",
+        "popularity_metrics": {
+            "views": 8787,
+            "likes": 145,
+            "comments": 13
+        },
+        "like_to_view_ratio": 0.0165,
+        "comment_to_view_ratio": 0.0015,
+        "country": "IN"
+    },
+    {
+        "workflow": "Automate Tasks with Pre-Built AI Agents | n8n Tutorial 🔥",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=8NKhyaBpfIU",
+        "popularity_metrics": {
+            "views": 258408,
+            "likes": 6013,
+            "comments": 238
+        },
+        "like_to_view_ratio": 0.0233,
+        "comment_to_view_ratio": 0.0009,
+        "country": "IN"
+    },
+    {
+        "workflow": "This AI Workflow Prints MONEY — n8n + ChatGPT + Automation Explained",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=kEW9vQiDQeI",
+        "popularity_metrics": {
+            "views": 293861,
+            "likes": 11863,
+            "comments": 536
+        },
+        "like_to_view_ratio": 0.0404,
+        "comment_to_view_ratio": 0.0018,
+        "country": "IN"
+    },
+    {
+        "workflow": "Build Your First AI Agent with n8n IN 30 Minutes | (NO CODING)",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=DbU5FXpd6xI",
+        "popularity_metrics": {
+            "views": 156107,
+            "likes": 3679,
+            "comments": 235
+        },
+        "like_to_view_ratio": 0.0236,
+        "comment_to_view_ratio": 0.0015,
+        "country": "IN"
+    },
+    {
+        "workflow": "DON'T Build n8n workflows, build Agentic Workflows! (Claude Code)",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=JkrH3ftxPYc",
+        "popularity_metrics": {
+            "views": 407453,
+            "likes": 8509,
+            "comments": 365
+        },
+        "like_to_view_ratio": 0.0209,
+        "comment_to_view_ratio": 0.0009,
+        "country": "IN"
+    },
+    {
+        "workflow": "10 Insane AI Agent Use Cases in n8n! (steal these)",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=Dt6u-yFEpsk",
+        "popularity_metrics": {
+            "views": 327898,
+            "likes": 5880,
+            "comments": 264
+        },
+        "like_to_view_ratio": 0.0179,
+        "comment_to_view_ratio": 0.0008,
+        "country": "IN"
+    },
+    {
+        "workflow": "n8n for Complete Beginners: Build Your First AI Workflow in 15 Min",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=7hafgtL3UJ0",
+        "popularity_metrics": {
+            "views": 4074,
+            "likes": 132,
+            "comments": 36
+        },
+        "like_to_view_ratio": 0.0324,
+        "comment_to_view_ratio": 0.0088,
+        "country": "IN"
+    },
+    {
+        "workflow": "n8n Now Builds For You (n8n Assistant)",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=2T-xz4DmacE",
+        "popularity_metrics": {
+            "views": 24198,
+            "likes": 465,
+            "comments": 55
+        },
+        "like_to_view_ratio": 0.0192,
+        "comment_to_view_ratio": 0.0023,
+        "country": "IN"
+    },
+    {
+        "workflow": "Create Your Own Automation With N8N - Complete Tutorial in Tamil | AI Coach John",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=B-c5k52z82k",
+        "popularity_metrics": {
+            "views": 105297,
+            "likes": 2868,
+            "comments": 165
+        },
+        "like_to_view_ratio": 0.0272,
+        "comment_to_view_ratio": 0.0016,
+        "country": "IN"
+    },
+    {
+        "workflow": "AI Agent Extracts Text From Images in n8n",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=XXmAQYCHucw",
+        "popularity_metrics": {
+            "views": 94570,
+            "likes": 1591,
+            "comments": 22
+        },
+        "like_to_view_ratio": 0.0168,
+        "comment_to_view_ratio": 0.0002,
+        "country": "IN"
+    },
+    {
+        "workflow": "n8n Tutorial for Beginners - Build Your First Free AI Agent",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=lAt_7Fx_tEs",
+        "popularity_metrics": {
+            "views": 143179,
+            "likes": 3878,
+            "comments": 105
+        },
+        "like_to_view_ratio": 0.0271,
+        "comment_to_view_ratio": 0.0007,
+        "country": "IN"
+    },
+    {
+        "workflow": "🚀 We Made Our n8n Workflow 97% FASTER - Here's How",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=4-ir-6pgQ14",
+        "popularity_metrics": {
+            "views": 13670,
+            "likes": 327,
+            "comments": 3
+        },
+        "like_to_view_ratio": 0.0239,
+        "comment_to_view_ratio": 0.0002,
         "country": "IN"
     },
     {
@@ -1304,12 +1304,12 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/hiring-ai-automation-engineer-n8n-ai-agents-for-small-business-client-projects-remote-20-55-hr/330154",
         "popularity_metrics": {
-            "views": 10311,
-            "likes": 71,
+            "views": 10569,
+            "likes": 72,
             "replies": 0,
             "contributors": 2
         },
-        "like_to_view_ratio": 0.0069,
+        "like_to_view_ratio": 0.0068,
         "comment_to_view_ratio": 0.0,
         "country": "Global"
     },
@@ -1318,13 +1318,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/whatsapp-ai-agent-in-production-how-do-you-handle-rapid-messages-memory-and-human-handoff/334331",
         "popularity_metrics": {
-            "views": 566,
+            "views": 604,
             "likes": 48,
             "replies": 40,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0848,
-        "comment_to_view_ratio": 0.0707,
+        "like_to_view_ratio": 0.0795,
+        "comment_to_view_ratio": 0.0662,
         "country": "Global"
     },
     {
@@ -1332,12 +1332,12 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/n8n-academy-temporarily-unavailable/335718",
         "popularity_metrics": {
-            "views": 770,
+            "views": 779,
             "likes": 22,
             "replies": 0,
             "contributors": 1
         },
-        "like_to_view_ratio": 0.0286,
+        "like_to_view_ratio": 0.0282,
         "comment_to_view_ratio": 0.0,
         "country": "Global"
     },
@@ -1346,13 +1346,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/403-forbidden-nginx-when-opening-n8n-academy-pages/335587",
         "popularity_metrics": {
-            "views": 365,
+            "views": 370,
             "likes": 12,
             "replies": 11,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0329,
-        "comment_to_view_ratio": 0.0301,
+        "like_to_view_ratio": 0.0324,
+        "comment_to_view_ratio": 0.0297,
         "country": "Global"
     },
     {
@@ -1360,13 +1360,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/n8n-v3-is-the-default-now-the-migration-report-never-ran-the-six-external-checks/333492",
         "popularity_metrics": {
-            "views": 332,
+            "views": 346,
             "likes": 10,
             "replies": 24,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0301,
-        "comment_to_view_ratio": 0.0723,
+        "like_to_view_ratio": 0.0289,
+        "comment_to_view_ratio": 0.0694,
         "country": "Global"
     },
     {
@@ -1374,12 +1374,12 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/hiring-n8n-ai-automation-developer-long-term-startup-partnership-remote/333076",
         "popularity_metrics": {
-            "views": 2534,
+            "views": 2612,
             "likes": 18,
             "replies": 0,
             "contributors": 2
         },
-        "like_to_view_ratio": 0.0071,
+        "like_to_view_ratio": 0.0069,
         "comment_to_view_ratio": 0.0,
         "country": "Global"
     },
@@ -1388,13 +1388,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/5-ways-an-n8n-workflow-can-finish-green-and-still-have-done-nothing-and-the-one-check-for-each/331134",
         "popularity_metrics": {
-            "views": 573,
+            "views": 581,
             "likes": 30,
             "replies": 61,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0524,
-        "comment_to_view_ratio": 0.1065,
+        "like_to_view_ratio": 0.0516,
+        "comment_to_view_ratio": 0.105,
         "country": "Global"
     },
     {
@@ -1402,41 +1402,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/when-your-n8n-ai-agent-says-done-but-the-action-didnt-really-happen-how-do-you-find-out/336302",
         "popularity_metrics": {
-            "views": 448,
+            "views": 490,
             "likes": 8,
-            "replies": 45,
+            "replies": 46,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0179,
-        "comment_to_view_ratio": 0.1004,
-        "country": "Global"
-    },
-    {
-        "workflow": "Best way to auto-post new blog articles from my website to a Facebook Page?",
-        "platform": "n8n Forum",
-        "url": "https://community.n8n.io/t/best-way-to-auto-post-new-blog-articles-from-my-website-to-a-facebook-page/333640",
-        "popularity_metrics": {
-            "views": 157,
-            "likes": 11,
-            "replies": 10,
-            "contributors": 5
-        },
-        "like_to_view_ratio": 0.0701,
-        "comment_to_view_ratio": 0.0637,
-        "country": "Global"
-    },
-    {
-        "workflow": "How are you handling duplicate webhook deliveries in production? (Stripe / Telegram / form retries creating double records)",
-        "platform": "n8n Forum",
-        "url": "https://community.n8n.io/t/how-are-you-handling-duplicate-webhook-deliveries-in-production-stripe-telegram-form-retries-creating-double-records/334973",
-        "popularity_metrics": {
-            "views": 476,
-            "likes": 15,
-            "replies": 38,
-            "contributors": 5
-        },
-        "like_to_view_ratio": 0.0315,
-        "comment_to_view_ratio": 0.0798,
+        "like_to_view_ratio": 0.0163,
+        "comment_to_view_ratio": 0.0939,
         "country": "Global"
     },
     {
@@ -1444,13 +1416,41 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/what-does-your-approval-step-do-when-nobody-answers/335759",
         "popularity_metrics": {
-            "views": 212,
+            "views": 222,
             "likes": 5,
             "replies": 20,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0236,
-        "comment_to_view_ratio": 0.0943,
+        "like_to_view_ratio": 0.0225,
+        "comment_to_view_ratio": 0.0901,
+        "country": "Global"
+    },
+    {
+        "workflow": "Best way to auto-post new blog articles from my website to a Facebook Page?",
+        "platform": "n8n Forum",
+        "url": "https://community.n8n.io/t/best-way-to-auto-post-new-blog-articles-from-my-website-to-a-facebook-page/333640",
+        "popularity_metrics": {
+            "views": 161,
+            "likes": 11,
+            "replies": 10,
+            "contributors": 5
+        },
+        "like_to_view_ratio": 0.0683,
+        "comment_to_view_ratio": 0.0621,
+        "country": "Global"
+    },
+    {
+        "workflow": "How are you handling duplicate webhook deliveries in production? (Stripe / Telegram / form retries creating double records)",
+        "platform": "n8n Forum",
+        "url": "https://community.n8n.io/t/how-are-you-handling-duplicate-webhook-deliveries-in-production-stripe-telegram-form-retries-creating-double-records/334973",
+        "popularity_metrics": {
+            "views": 525,
+            "likes": 16,
+            "replies": 39,
+            "contributors": 5
+        },
+        "like_to_view_ratio": 0.0305,
+        "comment_to_view_ratio": 0.0743,
         "country": "Global"
     },
     {
@@ -1458,13 +1458,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/besoin-daide-pour-automatiser-mon-activite-de-vente-debooks-avec-n8n/329965",
         "popularity_metrics": {
-            "views": 446,
+            "views": 455,
             "likes": 7,
             "replies": 19,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0157,
-        "comment_to_view_ratio": 0.0426,
+        "like_to_view_ratio": 0.0154,
+        "comment_to_view_ratio": 0.0418,
         "country": "Global"
     },
     {
@@ -1472,13 +1472,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/building-an-ai-receptionist-in-n8n-the-part-that-breaks-is-not-the-ai/336793",
         "popularity_metrics": {
-            "views": 259,
-            "likes": 3,
-            "replies": 26,
+            "views": 296,
+            "likes": 7,
+            "replies": 28,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0116,
-        "comment_to_view_ratio": 0.1004,
+        "like_to_view_ratio": 0.0236,
+        "comment_to_view_ratio": 0.0946,
         "country": "Global"
     },
     {
@@ -1486,13 +1486,27 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/how-do-you-manage-and-monitor-multiple-ai-powered-workflows/335392",
         "popularity_metrics": {
-            "views": 277,
+            "views": 299,
             "likes": 3,
             "replies": 22,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0108,
-        "comment_to_view_ratio": 0.0794,
+        "like_to_view_ratio": 0.01,
+        "comment_to_view_ratio": 0.0736,
+        "country": "Global"
+    },
+    {
+        "workflow": "After a human denies an AI Agent action, should it be allowed to try another way?",
+        "platform": "n8n Forum",
+        "url": "https://community.n8n.io/t/after-a-human-denies-an-ai-agent-action-should-it-be-allowed-to-try-another-way/334683",
+        "popularity_metrics": {
+            "views": 276,
+            "likes": 7,
+            "replies": 26,
+            "contributors": 5
+        },
+        "like_to_view_ratio": 0.0254,
+        "comment_to_view_ratio": 0.0942,
         "country": "Global"
     },
     {
@@ -1500,13 +1514,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/handing-an-n8n-workflow-to-a-client-what-breaks-after-import/334608",
         "popularity_metrics": {
-            "views": 266,
+            "views": 272,
             "likes": 3,
-            "replies": 20,
+            "replies": 21,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0113,
-        "comment_to_view_ratio": 0.0752,
+        "like_to_view_ratio": 0.011,
+        "comment_to_view_ratio": 0.0772,
         "country": "Global"
     },
     {
@@ -1514,13 +1528,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/roast-my-plan-n8n-does-the-plumbing-one-external-service-makes-every-scheduling-decision/336075",
         "popularity_metrics": {
-            "views": 247,
-            "likes": 5,
+            "views": 258,
+            "likes": 6,
             "replies": 23,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0202,
-        "comment_to_view_ratio": 0.0931,
+        "like_to_view_ratio": 0.0233,
+        "comment_to_view_ratio": 0.0891,
         "country": "Global"
     },
     {
@@ -1528,12 +1542,12 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/looking-for-an-automation-engineer-n8n-booking-bot-stateful-crm-sync-workflow/332530",
         "popularity_metrics": {
-            "views": 2591,
+            "views": 2659,
             "likes": 17,
             "replies": 5,
             "contributors": 3
         },
-        "like_to_view_ratio": 0.0066,
+        "like_to_view_ratio": 0.0064,
         "comment_to_view_ratio": 0.0019,
         "country": "Global"
     },
@@ -1542,13 +1556,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/what-should-a-human-approval-step-do-when-nobody-answers-my-fail-closed-pattern-and-why-expired-items-need-a-counter/330283",
         "popularity_metrics": {
-            "views": 348,
+            "views": 355,
             "likes": 1,
             "replies": 28,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0029,
-        "comment_to_view_ratio": 0.0805,
+        "like_to_view_ratio": 0.0028,
+        "comment_to_view_ratio": 0.0789,
         "country": "Global"
     },
     {
@@ -1556,41 +1570,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/if-you-run-n8n-for-clients-would-you-send-them-this-once-a-month/335664",
         "popularity_metrics": {
-            "views": 332,
-            "likes": 11,
-            "replies": 25,
+            "views": 374,
+            "likes": 12,
+            "replies": 28,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0331,
-        "comment_to_view_ratio": 0.0753,
-        "country": "Global"
-    },
-    {
-        "workflow": "How do you catch webhook triggers that never fired?",
-        "platform": "n8n Forum",
-        "url": "https://community.n8n.io/t/how-do-you-catch-webhook-triggers-that-never-fired/334203",
-        "popularity_metrics": {
-            "views": 303,
-            "likes": 5,
-            "replies": 23,
-            "contributors": 5
-        },
-        "like_to_view_ratio": 0.0165,
-        "comment_to_view_ratio": 0.0759,
-        "country": "Global"
-    },
-    {
-        "workflow": "Looking for an n8n operator to test recovery after a partial batch failure",
-        "platform": "n8n Forum",
-        "url": "https://community.n8n.io/t/looking-for-an-n8n-operator-to-test-recovery-after-a-partial-batch-failure/332051",
-        "popularity_metrics": {
-            "views": 330,
-            "likes": 6,
-            "replies": 20,
-            "contributors": 5
-        },
-        "like_to_view_ratio": 0.0182,
-        "comment_to_view_ratio": 0.0606,
+        "like_to_view_ratio": 0.0321,
+        "comment_to_view_ratio": 0.0749,
         "country": "Global"
     },
     {
@@ -1598,13 +1584,41 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/how-i-prevented-double-bookings-and-race-conditions-in-a-high-volume-ai-receptionist-agent-modular-sub-workflow-architecture/334673",
         "popularity_metrics": {
-            "views": 315,
+            "views": 338,
             "likes": 8,
-            "replies": 22,
+            "replies": 24,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0254,
-        "comment_to_view_ratio": 0.0698,
+        "like_to_view_ratio": 0.0237,
+        "comment_to_view_ratio": 0.071,
+        "country": "Global"
+    },
+    {
+        "workflow": "How do you catch webhook triggers that never fired?",
+        "platform": "n8n Forum",
+        "url": "https://community.n8n.io/t/how-do-you-catch-webhook-triggers-that-never-fired/334203",
+        "popularity_metrics": {
+            "views": 309,
+            "likes": 5,
+            "replies": 23,
+            "contributors": 5
+        },
+        "like_to_view_ratio": 0.0162,
+        "comment_to_view_ratio": 0.0744,
+        "country": "Global"
+    },
+    {
+        "workflow": "Looking for an n8n operator to test recovery after a partial batch failure",
+        "platform": "n8n Forum",
+        "url": "https://community.n8n.io/t/looking-for-an-n8n-operator-to-test-recovery-after-a-partial-batch-failure/332051",
+        "popularity_metrics": {
+            "views": 332,
+            "likes": 6,
+            "replies": 20,
+            "contributors": 5
+        },
+        "like_to_view_ratio": 0.0181,
+        "comment_to_view_ratio": 0.0602,
         "country": "Global"
     },
     {
@@ -1612,13 +1626,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/how-to-generate-a-unique-order-id-update-orders-in-google-sheets-and-pass-the-id-to-another-workflow/331979",
         "popularity_metrics": {
-            "views": 211,
+            "views": 214,
             "likes": 13,
             "replies": 13,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0616,
-        "comment_to_view_ratio": 0.0616,
+        "like_to_view_ratio": 0.0607,
+        "comment_to_view_ratio": 0.0607,
         "country": "Global"
     },
     {
@@ -1626,13 +1640,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/a-lead-follow-up-pattern-that-stops-itself-3-touches-then-done/333285",
         "popularity_metrics": {
-            "views": 131,
+            "views": 137,
             "likes": 4,
             "replies": 10,
             "contributors": 3
         },
-        "like_to_view_ratio": 0.0305,
-        "comment_to_view_ratio": 0.0763,
+        "like_to_view_ratio": 0.0292,
+        "comment_to_view_ratio": 0.073,
         "country": "Global"
     },
     {
@@ -1640,13 +1654,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/auditing-workflows-before-the-jan-feb-2027-openai-model-shutdowns-gpt-4o-gpt-4-1-whisper-1-how-are-you-handling-it/334469",
         "popularity_metrics": {
-            "views": 278,
+            "views": 298,
             "likes": 3,
-            "replies": 21,
+            "replies": 22,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0108,
-        "comment_to_view_ratio": 0.0755,
+        "like_to_view_ratio": 0.0101,
+        "comment_to_view_ratio": 0.0738,
         "country": "Global"
     },
     {
@@ -1654,13 +1668,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/send-an-sms-from-a-workflow-and-wait-for-the-delivery-receipt-before-the-next-step/331163",
         "popularity_metrics": {
-            "views": 272,
+            "views": 275,
             "likes": 6,
             "replies": 21,
             "contributors": 4
         },
-        "like_to_view_ratio": 0.0221,
-        "comment_to_view_ratio": 0.0772,
+        "like_to_view_ratio": 0.0218,
+        "comment_to_view_ratio": 0.0764,
         "country": "Global"
     },
     {
@@ -1678,59 +1692,17 @@
         "country": "Global"
     },
     {
-        "workflow": "After a human denies an AI Agent action, should it be allowed to try another way?",
-        "platform": "n8n Forum",
-        "url": "https://community.n8n.io/t/after-a-human-denies-an-ai-agent-action-should-it-be-allowed-to-try-another-way/334683",
-        "popularity_metrics": {
-            "views": 262,
-            "likes": 6,
-            "replies": 24,
-            "contributors": 5
-        },
-        "like_to_view_ratio": 0.0229,
-        "comment_to_view_ratio": 0.0916,
-        "country": "Global"
-    },
-    {
         "workflow": "What was the last mistake your workflow made that you had to clean up?",
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/what-was-the-last-mistake-your-workflow-made-that-you-had-to-clean-up/332680",
         "popularity_metrics": {
-            "views": 261,
+            "views": 271,
             "likes": 16,
-            "replies": 24,
+            "replies": 25,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0613,
-        "comment_to_view_ratio": 0.092,
-        "country": "Global"
-    },
-    {
-        "workflow": "My n8n workflow sent the same email twice, and every execution said \"success\"",
-        "platform": "n8n Forum",
-        "url": "https://community.n8n.io/t/my-n8n-workflow-sent-the-same-email-twice-and-every-execution-said-success/336834",
-        "popularity_metrics": {
-            "views": 216,
-            "likes": 12,
-            "replies": 19,
-            "contributors": 5
-        },
-        "like_to_view_ratio": 0.0556,
-        "comment_to_view_ratio": 0.088,
-        "country": "Global"
-    },
-    {
-        "workflow": "Your workflow got it wrong in front of a client: what did you say to them, and what changed afterwards?",
-        "platform": "n8n Forum",
-        "url": "https://community.n8n.io/t/your-workflow-got-it-wrong-in-front-of-a-client-what-did-you-say-to-them-and-what-changed-afterwards/333275",
-        "popularity_metrics": {
-            "views": 315,
-            "likes": 17,
-            "replies": 34,
-            "contributors": 5
-        },
-        "like_to_view_ratio": 0.054,
-        "comment_to_view_ratio": 0.1079,
+        "like_to_view_ratio": 0.059,
+        "comment_to_view_ratio": 0.0923,
         "country": "Global"
     },
     {
@@ -1738,13 +1710,27 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/this-is-what-my-morning-receipt-says-when-a-run-dies-halfway/337588",
         "popularity_metrics": {
-            "views": 205,
+            "views": 237,
             "likes": 14,
             "replies": 26,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0683,
-        "comment_to_view_ratio": 0.1268,
+        "like_to_view_ratio": 0.0591,
+        "comment_to_view_ratio": 0.1097,
+        "country": "Global"
+    },
+    {
+        "workflow": "My n8n workflow sent the same email twice, and every execution said \"success\"",
+        "platform": "n8n Forum",
+        "url": "https://community.n8n.io/t/my-n8n-workflow-sent-the-same-email-twice-and-every-execution-said-success/336834",
+        "popularity_metrics": {
+            "views": 223,
+            "likes": 12,
+            "replies": 19,
+            "contributors": 5
+        },
+        "like_to_view_ratio": 0.0538,
+        "comment_to_view_ratio": 0.0852,
         "country": "Global"
     },
     {
@@ -1752,13 +1738,27 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/n8n-webhook-works-in-test-mode-but-doesn-t-trigger-from-my-website/335908",
         "popularity_metrics": {
-            "views": 158,
+            "views": 171,
             "likes": 2,
-            "replies": 11,
+            "replies": 12,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0127,
-        "comment_to_view_ratio": 0.0696,
+        "like_to_view_ratio": 0.0117,
+        "comment_to_view_ratio": 0.0702,
+        "country": "Global"
+    },
+    {
+        "workflow": "Your workflow got it wrong in front of a client: what did you say to them, and what changed afterwards?",
+        "platform": "n8n Forum",
+        "url": "https://community.n8n.io/t/your-workflow-got-it-wrong-in-front-of-a-client-what-did-you-say-to-them-and-what-changed-afterwards/333275",
+        "popularity_metrics": {
+            "views": 318,
+            "likes": 17,
+            "replies": 34,
+            "contributors": 5
+        },
+        "like_to_view_ratio": 0.0535,
+        "comment_to_view_ratio": 0.1069,
         "country": "Global"
     },
     {
@@ -1766,13 +1766,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/how-do-you-detect-silent-failures-in-successful-n8n-workflows/334140",
         "popularity_metrics": {
-            "views": 236,
+            "views": 255,
             "likes": 2,
-            "replies": 13,
+            "replies": 15,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0085,
-        "comment_to_view_ratio": 0.0551,
+        "like_to_view_ratio": 0.0078,
+        "comment_to_view_ratio": 0.0588,
         "country": "Global"
     },
     {
@@ -1780,27 +1780,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/when-adding-another-n8n-node-becomes-technical-debt/336712",
         "popularity_metrics": {
-            "views": 141,
+            "views": 148,
             "likes": 2,
             "replies": 9,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0142,
-        "comment_to_view_ratio": 0.0638,
-        "country": "Global"
-    },
-    {
-        "workflow": "How do I handle password-protected PDFs in a batch workflow?",
-        "platform": "n8n Forum",
-        "url": "https://community.n8n.io/t/how-do-i-handle-password-protected-pdfs-in-a-batch-workflow/330945",
-        "popularity_metrics": {
-            "views": 192,
-            "likes": 1,
-            "replies": 15,
-            "contributors": 5
-        },
-        "like_to_view_ratio": 0.0052,
-        "comment_to_view_ratio": 0.0781,
+        "like_to_view_ratio": 0.0135,
+        "comment_to_view_ratio": 0.0608,
         "country": "Global"
     },
     {
@@ -1808,13 +1794,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/quote-enquiry-workflow-form-to-sheet-calendar-check-and-a-human-approved-reply/337180",
         "popularity_metrics": {
-            "views": 295,
-            "likes": 4,
-            "replies": 22,
+            "views": 349,
+            "likes": 8,
+            "replies": 25,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0136,
-        "comment_to_view_ratio": 0.0746,
+        "like_to_view_ratio": 0.0229,
+        "comment_to_view_ratio": 0.0716,
         "country": "Global"
     },
     {
@@ -1822,13 +1808,27 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/do-you-pin-your-models-or-let-them-get-swapped-for-you/331829",
         "popularity_metrics": {
-            "views": 200,
+            "views": 212,
             "likes": 13,
-            "replies": 16,
+            "replies": 17,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.065,
-        "comment_to_view_ratio": 0.08,
+        "like_to_view_ratio": 0.0613,
+        "comment_to_view_ratio": 0.0802,
+        "country": "Global"
+    },
+    {
+        "workflow": "How do I handle password-protected PDFs in a batch workflow?",
+        "platform": "n8n Forum",
+        "url": "https://community.n8n.io/t/how-do-i-handle-password-protected-pdfs-in-a-batch-workflow/330945",
+        "popularity_metrics": {
+            "views": 194,
+            "likes": 1,
+            "replies": 15,
+            "contributors": 5
+        },
+        "like_to_view_ratio": 0.0052,
+        "comment_to_view_ratio": 0.0773,
         "country": "Global"
     },
     {
@@ -1836,13 +1836,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/same-webhook-arrives-3-times-is-remove-duplicates-enough-or-do-you-put-a-unique-key-in-the-database/335102",
         "popularity_metrics": {
-            "views": 181,
+            "views": 186,
             "likes": 4,
             "replies": 13,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0221,
-        "comment_to_view_ratio": 0.0718,
+        "like_to_view_ratio": 0.0215,
+        "comment_to_view_ratio": 0.0699,
         "country": "Global"
     },
     {
@@ -1850,55 +1850,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/running-ai-agents-for-clients-do-you-charge-for-keeping-them-working-and-what-does-the-client-see/337820",
         "popularity_metrics": {
-            "views": 124,
-            "likes": 3,
-            "replies": 9,
-            "contributors": 5
-        },
-        "like_to_view_ratio": 0.0242,
-        "comment_to_view_ratio": 0.0726,
-        "country": "Global"
-    },
-    {
-        "workflow": "Would you let AI fix and publish an n8n workflow without reviewing the changes?",
-        "platform": "n8n Forum",
-        "url": "https://community.n8n.io/t/would-you-let-ai-fix-and-publish-an-n8n-workflow-without-reviewing-the-changes/330619",
-        "popularity_metrics": {
-            "views": 242,
-            "likes": 13,
-            "replies": 21,
-            "contributors": 5
-        },
-        "like_to_view_ratio": 0.0537,
-        "comment_to_view_ratio": 0.0868,
-        "country": "Global"
-    },
-    {
-        "workflow": "How to avoid loops with returning webhooks?",
-        "platform": "n8n Forum",
-        "url": "https://community.n8n.io/t/how-to-avoid-loops-with-returning-webhooks/333691",
-        "popularity_metrics": {
-            "views": 249,
-            "likes": 1,
-            "replies": 20,
-            "contributors": 5
-        },
-        "like_to_view_ratio": 0.004,
-        "comment_to_view_ratio": 0.0803,
-        "country": "Global"
-    },
-    {
-        "workflow": "Migrated 4 AI agents (including a large workflow) into Claude — stuck in loops and breaking. How do you stabilize multi-agent setups?",
-        "platform": "n8n Forum",
-        "url": "https://community.n8n.io/t/migrated-4-ai-agents-including-a-large-workflow-into-claude-stuck-in-loops-and-breaking-how-do-you-stabilize-multi-agent-setups/337173",
-        "popularity_metrics": {
-            "views": 163,
+            "views": 156,
             "likes": 4,
-            "replies": 14,
+            "replies": 13,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0245,
-        "comment_to_view_ratio": 0.0859,
+        "like_to_view_ratio": 0.0256,
+        "comment_to_view_ratio": 0.0833,
         "country": "Global"
     },
     {
@@ -1906,41 +1864,41 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/voice-booking-assistant-with-elevenlabs-n8n-google-calendar/337147",
         "popularity_metrics": {
-            "views": 155,
+            "views": 167,
             "likes": 7,
             "replies": 16,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0452,
-        "comment_to_view_ratio": 0.1032,
+        "like_to_view_ratio": 0.0419,
+        "comment_to_view_ratio": 0.0958,
         "country": "Global"
     },
     {
-        "workflow": "Slow MySQL in later N8N version",
+        "workflow": "Migrated 4 AI agents (including a large workflow) into Claude — stuck in loops and breaking. How do you stabilize multi-agent setups?",
         "platform": "n8n Forum",
-        "url": "https://community.n8n.io/t/slow-mysql-in-later-n8n-version/330574",
+        "url": "https://community.n8n.io/t/migrated-4-ai-agents-including-a-large-workflow-into-claude-stuck-in-loops-and-breaking-how-do-you-stabilize-multi-agent-setups/337173",
         "popularity_metrics": {
-            "views": 273,
-            "likes": 2,
-            "replies": 21,
-            "contributors": 5
-        },
-        "like_to_view_ratio": 0.0073,
-        "comment_to_view_ratio": 0.0769,
-        "country": "Global"
-    },
-    {
-        "workflow": "The 10-minute drill I run on a client's n8n after every restart",
-        "platform": "n8n Forum",
-        "url": "https://community.n8n.io/t/the-10-minute-drill-i-run-on-a-clients-n8n-after-every-restart/334385",
-        "popularity_metrics": {
-            "views": 165,
-            "likes": 10,
+            "views": 181,
+            "likes": 4,
             "replies": 15,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0606,
-        "comment_to_view_ratio": 0.0909,
+        "like_to_view_ratio": 0.0221,
+        "comment_to_view_ratio": 0.0829,
+        "country": "Global"
+    },
+    {
+        "workflow": "Would you let AI fix and publish an n8n workflow without reviewing the changes?",
+        "platform": "n8n Forum",
+        "url": "https://community.n8n.io/t/would-you-let-ai-fix-and-publish-an-n8n-workflow-without-reviewing-the-changes/330619",
+        "popularity_metrics": {
+            "views": 244,
+            "likes": 13,
+            "replies": 21,
+            "contributors": 5
+        },
+        "like_to_view_ratio": 0.0533,
+        "comment_to_view_ratio": 0.0861,
         "country": "Global"
     },
     {
@@ -1948,13 +1906,55 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/zero-outside-organisations-ran-my-n8n-check-this-week-what-turns-one-test-into-a-habit/334955",
         "popularity_metrics": {
-            "views": 174,
+            "views": 179,
             "likes": 7,
             "replies": 15,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0402,
-        "comment_to_view_ratio": 0.0862,
+        "like_to_view_ratio": 0.0391,
+        "comment_to_view_ratio": 0.0838,
+        "country": "Global"
+    },
+    {
+        "workflow": "How to avoid loops with returning webhooks?",
+        "platform": "n8n Forum",
+        "url": "https://community.n8n.io/t/how-to-avoid-loops-with-returning-webhooks/333691",
+        "popularity_metrics": {
+            "views": 251,
+            "likes": 1,
+            "replies": 20,
+            "contributors": 5
+        },
+        "like_to_view_ratio": 0.004,
+        "comment_to_view_ratio": 0.0797,
+        "country": "Global"
+    },
+    {
+        "workflow": "Slow MySQL in later N8N version",
+        "platform": "n8n Forum",
+        "url": "https://community.n8n.io/t/slow-mysql-in-later-n8n-version/330574",
+        "popularity_metrics": {
+            "views": 281,
+            "likes": 2,
+            "replies": 21,
+            "contributors": 5
+        },
+        "like_to_view_ratio": 0.0071,
+        "comment_to_view_ratio": 0.0747,
+        "country": "Global"
+    },
+    {
+        "workflow": "The 10-minute drill I run on a client's n8n after every restart",
+        "platform": "n8n Forum",
+        "url": "https://community.n8n.io/t/the-10-minute-drill-i-run-on-a-clients-n8n-after-every-restart/334385",
+        "popularity_metrics": {
+            "views": 171,
+            "likes": 10,
+            "replies": 15,
+            "contributors": 5
+        },
+        "like_to_view_ratio": 0.0585,
+        "comment_to_view_ratio": 0.0877,
         "country": "Global"
     },
     {
@@ -1962,27 +1962,13 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/execution-logs-too-large-to-display-in-the-ui-and-api-how-can-i-read-error-logs/333274",
         "popularity_metrics": {
-            "views": 165,
+            "views": 166,
             "likes": 3,
             "replies": 14,
             "contributors": 5
         },
-        "like_to_view_ratio": 0.0182,
-        "comment_to_view_ratio": 0.0848,
-        "country": "Global"
-    },
-    {
-        "workflow": "I built an AI engineer for my n8n workflows. It retried a failure tonight, then offered to stop it happening again",
-        "platform": "n8n Forum",
-        "url": "https://community.n8n.io/t/i-built-an-ai-engineer-for-my-n8n-workflows-it-retried-a-failure-tonight-then-offered-to-stop-it-happening-again/332786",
-        "popularity_metrics": {
-            "views": 172,
-            "likes": 7,
-            "replies": 13,
-            "contributors": 4
-        },
-        "like_to_view_ratio": 0.0407,
-        "comment_to_view_ratio": 0.0756,
+        "like_to_view_ratio": 0.0181,
+        "comment_to_view_ratio": 0.0843,
         "country": "Global"
     },
     {
@@ -1990,13 +1976,27 @@
         "platform": "n8n Forum",
         "url": "https://community.n8n.io/t/handling-the-25-30-waf-captcha-or-no-email-tail-in-b2b-domain-enrichment-workflows/334745",
         "popularity_metrics": {
-            "views": 223,
+            "views": 237,
             "likes": 0,
             "replies": 20,
             "contributors": 5
         },
         "like_to_view_ratio": 0.0,
-        "comment_to_view_ratio": 0.0897,
+        "comment_to_view_ratio": 0.0844,
+        "country": "Global"
+    },
+    {
+        "workflow": "I built an AI engineer for my n8n workflows. It retried a failure tonight, then offered to stop it happening again",
+        "platform": "n8n Forum",
+        "url": "https://community.n8n.io/t/i-built-an-ai-engineer-for-my-n8n-workflows-it-retried-a-failure-tonight-then-offered-to-stop-it-happening-again/332786",
+        "popularity_metrics": {
+            "views": 173,
+            "likes": 7,
+            "replies": 13,
+            "contributors": 4
+        },
+        "like_to_view_ratio": 0.0405,
+        "comment_to_view_ratio": 0.0751,
         "country": "Global"
     }
 ]
